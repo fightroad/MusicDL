@@ -1,6 +1,6 @@
 services:
   musicdl:
-    image: ghcr.io/fightroad/musicdl:latest
+    image: fightroad/musicdl:latest
     container_name: musicdl
     restart: unless-stopped
     ports:

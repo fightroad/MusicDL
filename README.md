@@ -80,8 +80,10 @@ docker compose up -d
 docker run -d --name musicdl \
   -p 8000:8000 \
   -v ./data:/app/data \
-  ghcr.io/fightroad/musicdl:latest
+  fightroad/musicdl:latest
 ```
+
+如果无法拉取，可将 `fightroad/musicdl` 替换为 `ghcr.io/fightroad/musicdl`。
 
 需要密码时加上 `-e AUTH_PASSWORD=你的密码`（compose 可在 `environment` 中配置）。
 
